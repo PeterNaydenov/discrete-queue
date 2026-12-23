@@ -2,7 +2,7 @@
 
 
 
-### 2.0.5 (2026-12-23)
+### 2.0.6 (2026-12-23)
 - [x] Dependency update. Ask-for-promise@3.2.2;
 
 
