@@ -15,7 +15,7 @@
   "author": "Peter Naydenov",
   "license": "MIT",
   "dependencies": {
-    "ask-for-promise": "^3.2.0"
+    "ask-for-promise": "^3.2.2"
   },
   "directories": {
     "test": "test"
